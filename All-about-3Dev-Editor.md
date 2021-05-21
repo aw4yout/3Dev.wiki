@@ -10,6 +10,6 @@ So, there's our model... But why is it black?
 ## Lights
 Without any lights, all objects in the scene will be black, so let's add one.
 Click on the "Light" button. Enter all data.
-![](https://psv4.userapi.com/c536436/u389154544/docs/d13/8f8950e9d4ed/2021-05-19-163958_1920x1080_scrot.png?extra=BCAber3V-7Cc2_YV5JjXDGTtLA6Tn044rZRP0zkqVbYbLlDDFrdTc715MPSptGSEAFNExfgKkIbFh7lae2xqrrqfp2_Ycu50UUQTRJAZ6ZjxwL3QM8nWp8hPjAKUbDJERxF0FATpC2CmJ2d02dA8gXBS)
+![](https://psv4.userapi.com/c536436/u389154544/docs/d13/d1b62ebf6e0b/2021-05-19-163958_1920x1080_scrot.png?extra=lV_a-u7rhWG2Au2mNtRQLX8lDYrqIQgaMC4qzkvHCx1JrLgVX-kQvzgYpg2MfhPxAWnHl7zS807Ydm5ifbVXs6shkr0O7jG_PLJsT8t8AJSOwRqVq6aINMaUd9IhEIYdsV9dswUZQweSocN-hxHYTx5r)
 Press ok. Now we have lighting!
-![](https://psv4.userapi.com/c536436/u389154544/docs/d24/d009d933bdae/2021-05-19-164013_1920x1080_scrot.png?extra=FnOngsYZJo_VfaygoCqTrxoIrqORnhje5Qr7V4PBskK_t4hzpM05Uf95J3fhVo3g4SnJKpuHGRQzhGlCevCBCnxl9dgB0MMilQrV58FQNs8YfqR6qX3rw4Un0tsI27evhiFQNd96AFBWaxBi1VNGE6Oq)
+![](https://psv4.userapi.com/c536436/u389154544/docs/d24/4603c4a4ceb5/2021-05-19-164013_1920x1080_scrot.png?extra=dLQv9xOtGx5cAjjdt1_onz9RiNs27SfBnonfIGgUiOLYqJTi2Q0M0yvC1w0-LJTmWoyqypfqON7L6pg7hX9MOHwGlY8cUd49QGDSMHx__VWFDM1cS9kzB_eLaz4ZM5TyH4YacaG0axf3QhpZBKY8iB9n)
