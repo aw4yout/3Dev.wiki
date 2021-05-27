@@ -1,6 +1,6 @@
 # 3Dev Editor
 ## Interface
-![](https://psv4.userapi.com/c536132/u389154544/docs/d28/cd6cccec1b30/2021-05-19-160955_1920x1080_scrot.png?extra=mhys6OKmClPmb7EgQqIVeACdvgZN_N5VexeVxk9flkV1Fo649_m28v9hHG2g7hm1_8ZdcpOqO2o0knaOW9hUFWnVVhkiXmA8GJX96T5FFGw6t2Z99jBSCNTpG4Iq_Lig-SweHmemKjdAPihAkmAG5n29)
+![](https://disk.yandex.ru/i/6Ttrr4fb75V2gw)
 ## Models
 To create a new model, click on the "Model" button. It will open a window, where you need to enter some data like filename, texture filename, ID, and position.
 ![](https://psv4.userapi.com/c536436/u389154544/docs/d25/345da063c8ef/2021-05-19-162811_1920x1080_scrot.png?extra=4SjEyFMMadMNv3LTnAWPe4DhI4mpUVlsuB0Hiz3AtXoa75ZXBZF7ZD8K7CDoNWu1C4zXKYepT4DltLy3hUkEiSAQsEmbrBPpgieXp8PW6lr31T9sMMVPVEF9qj0uJj5aRzkt80uNCKKAiwhlyDVkwnnX)
